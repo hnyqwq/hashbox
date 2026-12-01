@@ -2,6 +2,8 @@
 
 面向下载 ROM、系统镜像、大型安装包的普通用户的纯本地哈希校验工具。无需任何敏感权限，所有计算均在本地完成。
 
+**正式版下载**：[华为应用市场](https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.hashbox)
+
 ## 功能特性
 
 - **单文件校验**：支持 MD5 / SHA1 / SHA256，大文件自动流式分块计算
